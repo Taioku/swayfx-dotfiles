@@ -1,0 +1,12 @@
+[config]
+width=500
+height=500
+show=drun
+print_command=true
+prompt=Search
+allow_images=false
+term=kitty
+hide_scroll=true
+no_actions=true
+sort_order=alphabetical
+insensitive=true
